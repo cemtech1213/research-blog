@@ -1,0 +1,6 @@
+---
+title: 分类
+listing:
+  contents: ../posts
+  categories: true
+---

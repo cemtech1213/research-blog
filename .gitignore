@@ -1,0 +1,6 @@
+_site/
+.quarto/
+.env*
+*.pdf
+*.pem
+*.key

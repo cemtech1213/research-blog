@@ -1,0 +1,6 @@
+---
+title: 科研文章
+listing:
+  contents: posts
+  sort: title
+---
