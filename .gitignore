@@ -1,0 +1,9 @@
+_site/
+.quarto/
+.env*
+*.pdf
+*.pem
+*.key
+
+/.quarto/
+**/*.quarto_ipynb
