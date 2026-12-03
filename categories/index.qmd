@@ -1,6 +1,6 @@
 ---
 title: 分类
 listing:
-  contents: ../posts
+  contents: ../posts/*/index.qmd
   categories: true
 ---
